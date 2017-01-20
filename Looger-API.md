@@ -5,7 +5,21 @@ The NextGen Framework provides a Logging feature as API to log Info, Error, Debu
 
 **Details Logging API Urls:**
 
-1. LoggingDebug:  This api url is provided as a HttpPost Method, that takes the LogInfo Object as parameter and logs the message in the logger files configured in the api.
+1. **LoggingDebug:**  This api url is provided as a HttpPost Method, that takes the LogInfo Object as parameter and logs the message in the logger files configured in the api.
 
-Method:	POST 
-URL: api/v1/Logger/debug
+* Method:	POST 
+* URL: api/v1/Logger/debug
+* Parameter: LogInfo	
+* Object Type: LogInfo
+* Properties: 
+  1. ApplicationName : string,
+  2. LogMessage: string
+
+
+    {
+     applicationName: “App1”,
+     logMessage: “UserLoggedIn withId: 0029”
+    }
+
+
+
