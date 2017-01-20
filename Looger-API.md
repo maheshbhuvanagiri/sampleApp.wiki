@@ -16,10 +16,9 @@ The NextGen Framework provides a Logging feature as API to log Info, Error, Debu
   2. LogMessage: string
 
 
-    {
-     applicationName: “App1”,
-     logMessage: “UserLoggedIn withId: 0029”
-    }
-
+`    {`
+     `applicationName: “App1”,`
+     `logMessage: “UserLoggedIn withId: 0029”`
+    `}`
 
 
