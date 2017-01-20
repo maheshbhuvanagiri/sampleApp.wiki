@@ -15,10 +15,58 @@ The NextGen Framework provides a Logging feature as API to log Info, Error, Debu
   1. ApplicationName : string,
   2. LogMessage: string
 
+ Sample Json Object: 
+   {
+    applicationName: “App1”,
+    logMessage: “UserLoggedIn withId: 0029”
+   }
 
-`    {`
-     `applicationName: “App1”,`
-     `logMessage: “UserLoggedIn withId: 0029”`
-    `}`
+After successful logging of the log Info request from the api, a Http response message is returned to the Request with      
+
+ Response Code: 200
+ Response Message: “Logged Debug Message Successfully”
+
+2. **LoggingError:**  This api url is provided as a HttpPost Method, that takes the LogInfo Object as parameter and logs the message in the logger files configured in the api.
+
+* Method: POST 
+* URL: api/v1/Logger/error
+* Parameter: LogInfo	
+* Object Type: LogInfo
+* Properties: 
+  1. ApplicationName : string,
+  2. LogMessage: string
+
+ Sample Json Object: 
+   {
+    applicationName: “App1”,
+    logMessage: “Object Reference occurred”
+   }
+
+After successful logging of the log Info request from the api, a Http response message is returned to the Request with      
+
+ Response Code: 200
+ Response Message: “Logged Debug Message Successfully”
+
+1. **LoggingDebug:**  This api url is provided as a HttpPost Method, that takes the LogInfo Object as parameter and logs the message in the logger files configured in the api.
+
+* Method:	POST 
+* URL: api/v1/Logger/debug
+* Parameter: LogInfo	
+* Object Type: LogInfo
+* Properties: 
+  1. ApplicationName : string,
+  2. LogMessage: string
+
+ Sample Json Object: 
+   {
+    applicationName: “App1”,
+    logMessage: “UserLoggedIn withId: 0029”
+   }
+
+After successful logging of the log Info request from the api, a Http response message is returned to the Request with      
+
+ Response Code: 200
+ Response Message: “Logged Debug Message Successfully”
+
 
 
