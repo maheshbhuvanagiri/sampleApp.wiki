@@ -26,7 +26,7 @@ After successful logging of the log Info request from the api, a Http response m
  Response Code: 200
  Response Message: “Logged Debug Message Successfully”
 
-2. **LoggingError:**  This api url is provided as a HttpPost Method, that takes the LogInfo Object as parameter and logs the message in the logger files configured in the api.
+2. **LogError**  This api url is provided as a HttpPost Method, that takes the LogInfo Object as parameter and logs the message in the logger files configured in the api.
 
 * Method: POST 
 * URL: api/v1/Logger/error
@@ -68,5 +68,25 @@ After successful logging of the log Info request from the api, a Http response m
  Response Code: 200
  Response Message: “Logged Info Message Successfully”
 
+4. **LoggingFatal:**  This api url is provided as a HttpPost Method, that takes the LogInfo Object as parameter and logs the message in the logger files configured in the api.
+
+* Method:POST 
+* URL: api/v1/Logger/fatal
+* Parameter: LogInfo	
+* Object Type: LogInfo
+* Properties: 
+  1. ApplicationName : string,
+  2. LogMessage: string
+
+ Sample Json Object: 
+   {
+    applicationName: “App1”,
+    logMessage: “fatal message”
+   }
+
+After successful logging of the log Info request from the api, a Http response message is returned to the Request with      
+
+ Response Code: 200
+ Response Message: “Logged Fatal Message Successfully”
 
 
