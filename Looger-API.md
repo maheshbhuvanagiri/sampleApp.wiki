@@ -45,12 +45,12 @@ After successful logging of the log Info request from the api, a Http response m
 After successful logging of the log Info request from the api, a Http response message is returned to the Request with      
 
  Response Code: 200
- Response Message: “Logged Debug Message Successfully”
+ Response Message: “Logged Error Message Successfully”
 
-1. **LoggingDebug:**  This api url is provided as a HttpPost Method, that takes the LogInfo Object as parameter and logs the message in the logger files configured in the api.
+3. **LoggingInfo:**  This api url is provided as a HttpPost Method, that takes the LogInfo Object as parameter and logs the message in the logger files configured in the api.
 
 * Method:	POST 
-* URL: api/v1/Logger/debug
+* URL: api/v1/Logger/info
 * Parameter: LogInfo	
 * Object Type: LogInfo
 * Properties: 
@@ -60,13 +60,13 @@ After successful logging of the log Info request from the api, a Http response m
  Sample Json Object: 
    {
     applicationName: “App1”,
-    logMessage: “UserLoggedIn withId: 0029”
+    logMessage: “Information”
    }
 
 After successful logging of the log Info request from the api, a Http response message is returned to the Request with      
 
  Response Code: 200
- Response Message: “Logged Debug Message Successfully”
+ Response Message: “Logged Info Message Successfully”
 
 
 
